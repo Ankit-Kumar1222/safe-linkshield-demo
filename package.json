@@ -1,0 +1,13 @@
+{
+  "name": "safe-linkshield-demo",
+  "version": "1.0.0",
+  "description": "A safe demo project for GitHub repository security validation.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
